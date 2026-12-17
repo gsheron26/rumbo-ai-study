@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest
+reportlab   # synthetic fixtures
+pymupdf     # local comparison oracle in tests only (AGPL): never import from estudio/

@@ -1,0 +1,21 @@
+{"v":3,"createdOnFiles":{"v":1,"at":"2026-12-05T15:00:00Z"},"title":"MVP de estudio: journey y pantallas","launch":{"view":"canvas"},"pages":[],
+"boards":{
+"Main.dc.html":{"x":0,"y":0,"w":1840,"h":1100,"title":"Customer journey","is_interactive":true},
+"01-Inicio.dc.html":{"x":0,"y":1450,"w":1280,"h":860,"title":"01 · Inicio: ¿con qué material estudiamos?","is_interactive":true,"expand":"fill"},
+"03-Formato.dc.html":{"x":1360,"y":1450,"w":1280,"h":820,"title":"02 · ¿Cómo quieres estudiar?","is_interactive":true,"expand":"fill"},
+"04-Propuesta.dc.html":{"x":2720,"y":1450,"w":1280,"h":820,"title":"03 · Propuesta de curso","is_interactive":true,"expand":"fill"},
+"05-Curso.dc.html":{"x":0,"y":2660,"w":1280,"h":880,"title":"04 · Tu curso","is_interactive":true,"expand":"fill"},
+"06-Examen.dc.html":{"x":1360,"y":2660,"w":1280,"h":820,"title":"05 · ¿Qué tipo de examen?","is_interactive":true,"expand":"fill"},
+"07-Reto.dc.html":{"x":2720,"y":2660,"w":390,"h":844,"title":"06 · Reto opción múltiple (móvil)","is_interactive":true},
+"08-Oral.dc.html":{"x":3190,"y":2660,"w":1280,"h":820,"title":"07 · Práctica oral","is_interactive":true,"expand":"fill"},
+"09-Razonamiento.dc.html":{"x":4550,"y":2660,"w":1280,"h":820,"title":"08 · Razonamiento","is_interactive":true,"expand":"fill"},
+"10-Resultado.dc.html":{"x":5910,"y":2660,"w":1280,"h":820,"title":"09 · Resultado y repaso","is_interactive":true,"expand":"fill"}
+},
+"order":["Main.dc.html","01-Inicio.dc.html","03-Formato.dc.html","04-Propuesta.dc.html","05-Curso.dc.html","06-Examen.dc.html","07-Reto.dc.html","08-Oral.dc.html","09-Razonamiento.dc.html","10-Resultado.dc.html"],
+"notes":{
+"t-journey":{"x":0,"y":-300,"text":"Customer journey","kind":"title1","maxW":1840},
+"t-row1":{"x":0,"y":1180,"text":"Pantallas 1–3 · del material al curso","kind":"title1","maxW":4000},
+"t-row2":{"x":0,"y":2370,"text":"Pantallas 4–9 · estudiar, examinarse y repasar","kind":"title1","maxW":7190},
+"n-refs":{"x":1920,"y":0,"w":420,"text":"Referencias de layout (consultadas):\n• NotebookLM: 3 columnas, Fuentes · Chat · Studio, fuentes con checkbox y chips de cita (UChicago Academic Tech, abr 2026).\n• StudyFetch: el quiz usa los tipos de pregunta de tu examen real y da feedback tras cada respuesta.\n• Plantilla de quiz de Sleek: barra de progreso, temporizador y 4 fichas de respuesta de color.\nDel reporte: citas en todo, ítems que el alumno acepta, oral como feedback, video al final.","fill":"blue"}
+},
+"designSystems":[]}

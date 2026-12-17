@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Cómo quieres estudiar</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#3B3BD1}a:hover{color:#2A2AA8}
+</style>
+</helmet>
+<div style="width: 100%; min-height: 820px; box-sizing: border-box; background: #F6F5F2; font-family: Inter, system-ui, sans-serif; color: #17171A; display: flex; flex-direction: column">
+<header style="display: flex; align-items: center; gap: 20px; padding: 18px 40px; border-bottom: 1px solid #E3E1DC; background: #fff">
+<span style="font-family: 'Space Grotesk'; font-weight: 700; font-size: 22px">Rumbo</span>
+<span style="font-size: 13px; padding: 6px 12px; border-radius: 999px; background: #ECECFB; color: #3B3BD1; font-weight: 600">Parcial de Microeconomía · jueves</span>
+<ol style="margin: 0 0 0 auto; padding: 0; list-style: none; display: flex; gap: 8px; font-size: 13px; color: #5B5B63">
+<li>1 Tu material ✓</li><li>›</li><li style="color: #3B3BD1; font-weight: 600">2 Cómo estudiar</li><li>›</li><li>3 Tu curso</li><li>›</li><li>4 Examen</li>
+</ol>
+</header>
+
+<main style="flex: 1; display: flex; flex-direction: column; gap: 22px; padding: 36px 40px; max-width: 1200px; margin: 0 auto; width: 100%; box-sizing: border-box">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<a href="01-Inicio.dc.html" style="font-size: 14px; text-decoration: none">← Añadir más material</a>
+<h1 style="margin: 0; font-family: 'Space Grotesk'; font-size: 32px">Listo: leí 11 archivos y 4 notas. ¿Cómo quieres estudiarlos?</h1>
+<p style="margin: 0; color: #5B5B63; font-size: 15px">Marca uno o varios. Cada módulo de tu curso tendrá todos los que marques, hechos de tu mismo material: son formas distintas de ver lo mismo y cambias entre ellas con pestañas. <b style="color: #17171A">El primero que marques queda listo al instante; los demás se crean cuando abres su pestaña</b> (tardan menos de un minuto).</p>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px">
+<sc-for list="{{ formats }}" as="f" hint-placeholder-count="5">
+<button type="button" aria-pressed="{{ f.pressed }}" onClick="{{ f.toggle }}" style="box-sizing: border-box; {{ f.cardStyle }}">
+<span style="display: flex; justify-content: space-between; align-items: center; width: 100%">
+<span style="flex: none; {{ f.iconStyle }}" aria-hidden="true">{{ f.glyph }}</span>
+<span style="flex: none; {{ f.checkStyle }}" aria-hidden="true">{{ f.check }}</span>
+</span>
+<b style="font-size: 17px">{{ f.name }}</b>
+<span style="font-size: 13px; color: #5B5B63; line-height: 1.45">{{ f.desc }}</span>
+<span style="font-size: 12px; font-weight: 600; color: {{ f.tagColor }}">{{ f.tag }}</span>
+</button>
+</sc-for>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 24px; background: #fff; border: 1px solid #E3E1DC; border-radius: 16px; padding: 20px">
+<div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 10px">
+<b style="font-size: 15px">¿Cuánto tiempo tienes al día?</b>
+<div style="display: flex; gap: 8px; flex-wrap: wrap">
+<button type="button" style="font: inherit; font-size: 14px; padding: 9px 14px; border-radius: 999px; border: 1px solid #E3E1DC; background: #fff">20 min</button>
+<button type="button" aria-pressed="true" style="font: inherit; font-size: 14px; padding: 9px 14px; border-radius: 999px; border: 2px solid #3B3BD1; background: #ECECFB; color: #3B3BD1; font-weight: 600">45 min</button>
+<button type="button" style="font: inherit; font-size: 14px; padding: 9px 14px; border-radius: 999px; border: 1px solid #E3E1DC; background: #fff">1 h 30</button>
+</div>
+</div>
+<div style="flex: 2 1 420px; display: flex; gap: 12px; align-items: flex-start; background: #ECECFB; border-radius: 12px; padding: 14px 16px; font-size: 14px; line-height: 1.5">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3B3BD1" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M12 3l2.5 5.5L20 11l-5.5 2.5L12 19l-2.5-5.5L4 11l5.5-2.5z"/></svg>
+<span>Faltan 3 días: te propongo <b>resumen + narración</b> para entender y <b>mapa mental</b> para conectar. El video puede llegar tarde para el jueves.</span>
+</div>
+</div>
+
+<a href="04-Propuesta.dc.html" style="align-self: flex-end; padding: 13px 22px; border-radius: 12px; background: #3B3BD1; color: #fff; font-weight: 600; text-decoration: none">Ver propuesta de curso</a>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":820}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { order: ['resumen', 'narracion', 'mapa'] }; }
+  renderVals() {
+    const base = [
+      { id: 'resumen', glyph: 'Aa', name: 'Resumen', desc: 'Lo esencial de tus apuntes, con la cita de cada idea.', tag: '~5 min de lectura por módulo', tagColor: '#5B5B63' },
+      { id: 'narracion', glyph: '♪', name: 'Narración', desc: 'Alguien te lee tus apuntes, o los explica a dos voces tipo podcast.', tag: '~8 min de audio por módulo', tagColor: '#5B5B63' },
+      { id: 'diagrama', glyph: '⇄', name: 'Diagrama', desc: 'Procesos y causas en flechas: qué lleva a qué.', tag: 'Listo en segundos', tagColor: '#5B5B63' },
+      { id: 'mapa', glyph: '✳', name: 'Mapa mental', desc: 'Conceptos y tus notas conectadas en un solo mapa.', tag: 'Listo en segundos', tagColor: '#5B5B63' },
+      { id: 'video', glyph: '▶', name: 'Video animado', desc: 'Explicación con animaciones de pizarra y narración.', tag: 'BETA · tarda más en generarse', tagColor: '#B45309' }
+    ];
+    const order = this.state.order;
+    const formats = base.map((f) => {
+      const idx = order.indexOf(f.id);
+      const sel = idx >= 0;
+      const tag = !sel ? f.tag : (idx === 0 ? '1º · listo al crear el curso' : (idx + 1) + 'º · se crea al abrir su pestaña');
+      const tagColor = !sel ? f.tagColor : (idx === 0 ? '#1F7A4D' : '#3B3BD1');
+      return { ...f, tag, tagColor, pressed: sel ? 'true' : 'false', check: sel ? String(idx + 1) : '',
+        cardStyle: 'font: inherit; text-align: left; cursor: pointer; display: flex; flex-direction: column; gap: 10px; padding: 18px; border-radius: 16px; min-height: 230px; color: #17171A; ' + (sel ? 'background: #fff; border: 2px solid #3B3BD1; box-shadow: 0 6px 20px rgba(59,59,209,.12)' : 'background: #fff; border: 2px solid #E3E1DC'),
+        iconStyle: 'width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; font-size: 20px; font-weight: 700; ' + (sel ? 'background: #3B3BD1; color: #fff' : 'background: #F1F0EC; color: #17171A'),
+        checkStyle: 'width: 24px; height: 24px; border-radius: 7px; display: grid; place-items: center; font-size: 14px; font-weight: 700; ' + (sel ? 'background: #3B3BD1; color: #fff' : 'border: 2px solid #C9C8C2; box-sizing: border-box'),
+        toggle: () => this.setState({ order: sel ? order.filter((x) => x !== f.id) : [...order, f.id] }) };
+    });
+    return { formats };
+  }
+}
+</script>
+</body>
+</html>

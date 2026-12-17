@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Tu curso</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#3B3BD1}a:hover{color:#2A2AA8}
+</style>
+</helmet>
+<div style="width: 100%; min-height: 880px; box-sizing: border-box; background: #F6F5F2; font-family: Inter, system-ui, sans-serif; color: #17171A; display: flex; flex-direction: column">
+<header style="display: flex; align-items: center; gap: 16px; padding: 14px 28px; border-bottom: 1px solid #E3E1DC; background: #fff">
+<span style="font-family: 'Space Grotesk'; font-weight: 700; font-size: 22px">Rumbo</span>
+<span style="font-size: 15px; font-weight: 600">Microeconomía · parcial del jueves</span>
+<form style="margin-left: auto; flex: 0 1 420px; display: flex; align-items: center; gap: 8px; border: 1px solid #C9C8F2; border-radius: 12px; padding: 6px 6px 6px 14px; background: #fff">
+<label for="ask" style="position: absolute; left: -9999px">Pregúntale a tu material</label>
+<input id="ask" type="text" placeholder="Pregúntale a tu material…" style="flex: 1; border: 0; outline: 0; font: inherit; font-size: 14px; min-width: 0">
+<button type="button" aria-label="Dictar pregunta" style="width: 34px; height: 34px; border-radius: 9px; border: 0; background: #ECECFB; display: grid; place-items: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3B3BD1" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></svg></button>
+</form>
+</header>
+
+<div style="flex: 1; display: grid; grid-template-columns: 260px minmax(0, 1fr) 280px; gap: 16px; padding: 16px">
+<aside style="background: #fff; border: 1px solid #E3E1DC; border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 12px; font-size: 14px">
+<div style="display: flex; justify-content: space-between; align-items: center"><b>Fuentes</b><button type="button" aria-label="Añadir fuente" style="width: 30px; height: 30px; border-radius: 8px; border: 1px solid #E3E1DC; background: #fff; font-size: 18px">+</button></div>
+<label style="display: flex; gap: 10px; align-items: center"><input type="checkbox" checked style="width: 18px; height: 18px; accent-color: #3B3BD1">Apuntes clase 2.pdf</label>
+<label style="display: flex; gap: 10px; align-items: center"><input type="checkbox" checked style="width: 18px; height: 18px; accent-color: #3B3BD1">Clase 3 – elasticidad.mp3</label>
+<label style="display: flex; gap: 10px; align-items: center"><input type="checkbox" checked style="width: 18px; height: 18px; accent-color: #3B3BD1">Libro · cap. 4</label>
+<label style="display: flex; gap: 10px; align-items: center; color: #5B5B63"><input type="checkbox" style="width: 18px; height: 18px; accent-color: #3B3BD1">Libro · cap. 6</label>
+<label style="display: flex; gap: 10px; align-items: center"><input type="checkbox" checked style="width: 18px; height: 18px; accent-color: #3B3BD1">Mis notas P·C·F (4)</label>
+<span style="font-size: 12px; color: #5B5B63; border-top: 1px solid #EFEDE8; padding-top: 10px">Solo uso las fuentes marcadas. Desmarca para enfocarte.</span>
+</aside>
+
+<main style="background: #fff; border: 1px solid #E3E1DC; border-radius: 16px; padding: 22px 26px; display: flex; flex-direction: column; gap: 16px; min-width: 0">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 12px; font-weight: 600; color: #3B3BD1">MÓDULO 1 DE 3 · LUNES</span>
+<h1 style="margin: 0; font-family: 'Space Grotesk'; font-size: 28px">Qué es la elasticidad precio</h1>
+</div>
+<div role="tablist" style="display: flex; gap: 6px; border-bottom: 1px solid #EFEDE8">
+<button type="button" role="tab" aria-selected="true" style="font: inherit; font-size: 14px; font-weight: 600; padding: 10px 14px; border: 0; border-bottom: 2px solid #3B3BD1; background: none; color: #3B3BD1">Resumen</button>
+<button type="button" role="tab" aria-selected="false" style="font: inherit; font-size: 14px; padding: 10px 14px; border: 0; background: none; color: #5B5B63; display: flex; gap: 6px; align-items: center">Narración <span style="font-size: 11px; padding: 2px 6px; border-radius: 5px; background: #F1F0EC">se crea al abrir</span></button>
+<button type="button" role="tab" aria-selected="false" style="font: inherit; font-size: 14px; padding: 10px 14px; border: 0; background: none; color: #5B5B63; display: flex; gap: 6px; align-items: center">Mapa mental <span style="font-size: 11px; padding: 2px 6px; border-radius: 5px; background: #F1F0EC">se crea al abrir</span></button>
+</div>
+
+<div style="display: flex; align-items: center; gap: 12px; background: #F6F5F2; border-radius: 12px; padding: 10px 14px">
+<button type="button" aria-label="Escuchar el resumen" style="width: 38px; height: 38px; border-radius: 50%; border: 0; background: #3B3BD1; display: grid; place-items: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg></button>
+<span style="font-size: 13px; color: #5B5B63">¿Prefieres escucharlo? Toca y creo la narración de este módulo · menos de 1 min</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 12px; font-size: 15.5px; line-height: 1.65">
+<p style="margin: 0">La elasticidad precio de la demanda mide cuánto cambia, en porcentaje, la cantidad que la gente compra cuando el precio sube o baja un 1 %. <button type="button" style="font: inherit; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 6px; border: 0; background: #ECECFB; color: #3B3BD1; cursor: pointer">Apuntes clase 2 · p. 3</button></p>
+<p style="margin: 0">Si su valor absoluto es mayor que 1, la demanda es elástica: subir el precio hace caer el ingreso total. <button type="button" style="font: inherit; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 6px; border: 0; background: #ECECFB; color: #3B3BD1; cursor: pointer">Clase 3 · 14:20</button></p>
+<p style="margin: 0">Los bienes con muchos sustitutos, o que no son de primera necesidad, suelen ser más elásticos. <button type="button" style="font: inherit; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 6px; border: 0; background: #ECECFB; color: #3B3BD1; cursor: pointer">Libro cap. 4 · p. 112</button></p>
+</div>
+
+<div style="border: 1px solid #F2D8B4; background: #FFF8EE; border-radius: 12px; padding: 14px 16px; display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 12px; font-weight: 600; color: #8A4B0B">TU NOTA · 02/12/2026 · Libro de micro, p. 112</span>
+<span style="font-size: 14.5px">«Si el bien es de lujo, subir el precio espanta más clientes que si es básico.»</span>
+<div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 13px">
+<span style="color: #5B5B63">¿Conectar con «demanda elástica»?</span>
+<button type="button" style="font: inherit; font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 8px; border: 0; background: #3B3BD1; color: #fff">Aceptar enlace</button>
+<button type="button" style="font: inherit; font-size: 13px; padding: 6px 12px; border-radius: 8px; border: 1px solid #E3E1DC; background: #fff">Descartar</button>
+</div>
+</div>
+</main>
+
+<aside style="display: flex; flex-direction: column; gap: 14px">
+<div style="background: #fff; border: 1px solid #E3E1DC; border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 10px; font-size: 14px">
+<b>Tu curso</b>
+<span style="display: flex; justify-content: space-between"><span>1 · Elasticidad precio</span><span style="color: #3B3BD1; font-weight: 600">En curso</span></span>
+<span style="display: flex; justify-content: space-between; color: #5B5B63"><span>2 · Ingreso total</span><span>Mar</span></span>
+<span style="display: flex; justify-content: space-between; color: #5B5B63"><span>3 · Excedente</span><span>Mié</span></span>
+</div>
+<div style="background: #fff; border: 1px solid #E3E1DC; border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 10px; font-size: 14px">
+<b>Crear más formatos</b>
+<button type="button" style="font: inherit; font-size: 14px; text-align: left; padding: 10px 12px; border-radius: 10px; border: 1px solid #E3E1DC; background: #fff">⇄ Diagrama de este módulo</button>
+<button type="button" style="font: inherit; font-size: 14px; text-align: left; padding: 10px 12px; border-radius: 10px; border: 1px solid #E3E1DC; background: #fff">♪ Podcast a dos voces</button>
+<div style="padding: 10px 12px; border-radius: 10px; background: #FFF4E5; color: #8A4B0B; font-size: 13px">▶ Video animado (beta): en cola, ~12 min</div>
+</div>
+<a href="06-Examen.dc.html" style="padding: 14px; border-radius: 14px; background: #17171A; color: #fff; font-weight: 600; text-decoration: none; text-align: center">Ponerme a prueba</a>
+</aside>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":880}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

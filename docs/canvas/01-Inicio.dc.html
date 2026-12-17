@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Inicio: tu material</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#3B3BD1}a:hover{color:#2A2AA8}
+</style>
+</helmet>
+<div style="width: 100%; min-height: 820px; box-sizing: border-box; background: #F6F5F2; font-family: Inter, system-ui, sans-serif; color: #17171A; display: flex; flex-direction: column">
+<header style="display: flex; justify-content: space-between; align-items: center; padding: 18px 40px; border-bottom: 1px solid #E3E1DC; background: #fff">
+<span style="font-family: 'Space Grotesk'; font-weight: 700; font-size: 22px">Rumbo</span>
+<ol aria-label="Pasos" style="margin: 0; padding: 0; list-style: none; display: flex; gap: 8px; align-items: center; font-size: 13px; color: #5B5B63">
+<li style="display: flex; align-items: center; gap: 6px; color: #3B3BD1; font-weight: 600"><span style="width: 22px; height: 22px; border-radius: 50%; background: #3B3BD1; color: #fff; display: grid; place-items: center; font-size: 12px">1</span>Tu material</li>
+<li aria-hidden="true">—</li>
+<li style="display: flex; align-items: center; gap: 6px"><span style="width: 22px; height: 22px; border-radius: 50%; border: 1.5px solid #C9C8C2; display: grid; place-items: center; font-size: 12px">2</span>Cómo estudiar</li>
+<li aria-hidden="true">—</li>
+<li style="display: flex; align-items: center; gap: 6px"><span style="width: 22px; height: 22px; border-radius: 50%; border: 1.5px solid #C9C8C2; display: grid; place-items: center; font-size: 12px">3</span>Tu curso</li>
+<li aria-hidden="true">—</li>
+<li style="display: flex; align-items: center; gap: 6px"><span style="width: 22px; height: 22px; border-radius: 50%; border: 1.5px solid #C9C8C2; display: grid; place-items: center; font-size: 12px">4</span>Examen</li>
+</ol>
+<span style="width: 36px; height: 36px; border-radius: 50%; background: #ECECFB; color: #3B3BD1; display: grid; place-items: center; font-weight: 600; font-size: 14px">A</span>
+</header>
+
+<main style="flex: 1; display: flex; flex-direction: column; align-items: center; padding: 48px 40px 40px; gap: 24px">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center">
+<h1 style="margin: 0; font-family: 'Space Grotesk'; font-size: 42px">Hola, Ana. ¿Con qué material estudiamos?</h1>
+<p style="margin: 0; font-size: 16px; color: #5B5B63">Sube lo que tengas, como lo tengas. Yo lo ordeno.</p>
+</div>
+
+<div style="width: 100%; max-width: 980px; border: 2px dashed #C9C8F2; border-radius: 22px; background: #fff; padding: 26px; display: flex; flex-direction: column; gap: 18px">
+<span style="text-align: center; font-size: 15px; color: #5B5B63">Arrastra aquí tus archivos o una carpeta, o elige una opción</span>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px">
+<button type="button" style="font: inherit; cursor: pointer; background: #F6F5F2; border: 1px solid #E3E1DC; border-radius: 16px; padding: 20px 14px; display: flex; flex-direction: column; align-items: center; gap: 10px; color: #17171A">
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3B3BD1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a1 1 0 00-1 1v16a1 1 0 001 1h12a1 1 0 001-1V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>
+<b style="font-size: 15px">Archivos</b><span style="font-size: 12.5px; color: #5B5B63; text-align: center">Apuntes, libros, PDF, Word, fotos</span></button>
+<button type="button" style="font: inherit; cursor: pointer; background: #F6F5F2; border: 1px solid #E3E1DC; border-radius: 16px; padding: 20px 14px; display: flex; flex-direction: column; align-items: center; gap: 10px; color: #17171A">
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3B3BD1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6a1 1 0 011-1h5l2 2h9a1 1 0 011 1v10a1 1 0 01-1 1H4a1 1 0 01-1-1z"/></svg>
+<b style="font-size: 15px">Carpeta</b><span style="font-size: 12.5px; color: #5B5B63; text-align: center">Toda la carpeta de la materia</span></button>
+<button type="button" style="font: inherit; cursor: pointer; background: #F6F5F2; border: 1px solid #E3E1DC; border-radius: 16px; padding: 20px 14px; display: flex; flex-direction: column; align-items: center; gap: 10px; color: #17171A">
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3B3BD1" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></svg>
+<b style="font-size: 15px">Grabar o dictar</b><span style="font-size: 12.5px; color: #5B5B63; text-align: center">Una clase o tu voz; lo transcribo</span></button>
+<button type="button" style="font: inherit; cursor: pointer; background: #FFF8EE; border: 1px solid #F2D8B4; border-radius: 16px; padding: 20px 14px; display: flex; flex-direction: column; align-items: center; gap: 10px; color: #17171A">
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#B45309" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9a2.8 2.8 0 00-4-4L4 16z"/></svg>
+<b style="font-size: 15px">Nota de un libro</b><span style="font-size: 12.5px; color: #5B5B63; text-align: center">Pensamiento · cita · fecha</span></button>
+</div>
+
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 14px">
+<li style="display: flex; align-items: center; gap: 12px; padding: 10px 14px; border-radius: 12px; background: #F6F5F2"><span style="font-size: 11px; font-weight: 700; color: #3B3BD1; width: 32px">PDF</span><span style="flex: 1"><b>Micro – apuntes</b> · carpeta, 6 archivos</span><span style="color: #1F7A4D; font-weight: 600">Listo ✓</span></li>
+<li style="display: flex; align-items: center; gap: 12px; padding: 10px 14px; border-radius: 12px; background: #F6F5F2"><span style="font-size: 11px; font-weight: 700; color: #3B3BD1; width: 32px">PDF</span><span style="flex: 1"><b>Libro de microeconomía</b> · caps. 4–6</span><span style="color: #5B5B63">Leyendo… 71 %</span></li>
+<li style="display: flex; align-items: center; gap: 12px; padding: 10px 14px; border-radius: 12px; background: #F6F5F2"><span style="font-size: 11px; font-weight: 700; color: #B45309; width: 32px">MP3</span><span style="flex: 1"><b>Clase 3 – elasticidad</b> · 1 h 12 min</span><span style="color: #5B5B63">Transcribiendo… 38 %</span></li>
+<li style="display: flex; align-items: center; gap: 12px; padding: 10px 14px; border-radius: 12px; background: #FFF8EE"><span style="font-size: 11px; font-weight: 700; color: #B45309; width: 32px">NOTA</span><span style="flex: 1"><b>4 notas</b> pensamiento · cita · fecha</span><span style="color: #1F7A4D; font-weight: 600">Listo ✓</span></li>
+</ul>
+</div>
+
+<div style="width: 100%; max-width: 980px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap">
+<div style="flex: 1 1 520px; display: flex; align-items: center; gap: 10px; background: #fff; border: 1px solid #E3E1DC; border-radius: 14px; padding: 8px 8px 8px 16px">
+<label for="goal" style="font-size: 13px; font-weight: 600; white-space: nowrap">¿Para qué es? <span style="font-weight: 400; color: #5B5B63">(opcional)</span></label>
+<input id="goal" type="text" value="Parcial de Micro el jueves" style="flex: 1; border: 0; outline: 0; font: inherit; font-size: 15px; min-width: 0">
+<button type="button" aria-label="Dictar (Whisper)" style="width: 40px; height: 40px; border-radius: 10px; border: 0; background: #ECECFB; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3B3BD1" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></svg></button>
+</div>
+<a href="03-Formato.dc.html" style="padding: 15px 24px; border-radius: 14px; background: #3B3BD1; color: #fff; font-weight: 600; font-size: 16px; text-decoration: none">Siguiente: cómo quieres estudiar →</a>
+</div>
+<span style="font-size: 13px; color: #5B5B63">Puedes seguir mientras termino de leer. Todo queda privado en tu espacio.</span>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":820}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

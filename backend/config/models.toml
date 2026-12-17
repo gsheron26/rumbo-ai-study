@@ -1,0 +1,54 @@
+# Task -> model routing (OpenRouter, OpenAI-compatible). Keys come from .env, never from here.
+[openrouter]
+base_url = "https://openrouter.ai/api/v1"
+timeout_s = 120
+spend_cap_usd = 2.0          # hard cap on SUM(llm_calls.costo_usd); calls fail beyond it
+
+# Sent on every request. provider.zdr = Zero Data Retention per request.
+[openrouter.extra]
+provider = { zdr = true }
+
+[tasks.ocr]
+model = "deepseek/deepseek-v4.1-flash"
+reasoning = { enabled = false }
+max_tokens = 4000
+
+[tasks.ocr_check]           # independent transcription by another lab, diffed word by word
+model = "anthropic/claude-haiku-5.5"
+max_tokens = 4000
+
+[tasks.resumen]
+model = "anthropic/claude-haiku-5.5"
+max_tokens = 10000         # oraciones + citas literales en JSON: 4000 cortó 4 de 8 módulos del PDF real
+
+[tasks.modulos]
+model = "anthropic/claude-haiku-5.5"
+max_tokens = 3000
+
+[tasks.preguntas]
+model = "anthropic/claude-haiku-5.5"
+max_tokens = 10000         # 10 MC + 2 orales + 1 razonamiento en JSON: 4000 se cortaba (finish_reason=length) con material real
+
+[tasks.juez_citas]          # different lab than the summary writer
+model = "deepseek/deepseek-v4.1-flash"
+reasoning = { enabled = false }
+max_tokens = 400
+
+[tasks.oral]
+model = "anthropic/claude-haiku-5.5"
+max_tokens = 1500
+
+[tts]
+base_url = "https://api.elevenlabs.io/v1"
+model_id = "eleven_multilingual_v2"
+voice_id = "MjtZn5tagxL1RO6w9ER5"
+char_cap = 15000             # hard cap on SUM(tts_calls.chars)
+
+[asr]
+model = "small"              # RTX 3050 Ti (4 GB): small/medium; large-v3 fp16 is tight
+device = "auto"              # falls back to cpu int8 if CUDA DLLs fail to load
+compute_type = "int8_float16"
+language = "es"
+
+[limits]
+max_upload_mb = 200
